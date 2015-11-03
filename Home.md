@@ -8,6 +8,9 @@ Braindump: Tuesday Meeting (November 3rd)
   * example: 'toolbox' that allows moving objects
   * explicitly non-usable, so it does not stick ;)
   * magnifying glass, joystick, ...
+* shadow dom abstraction
+  * synchronization/change listener for persisting the page + collaborating
+  * mutation observer usable? -> yep
 
 Braindump: Morphic Abstractions
 * grabbing <=> manipulating DOM structure (aka setting relative positioning)
