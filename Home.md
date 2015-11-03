@@ -1,4 +1,13 @@
-Welcome to the lively4-core wiki!
+Braindump: Tuesday Meeting (November 3rd)
+* grabbing
+** constraints on grabbing
+** preview
+** zoom-effect when resting w/o dropping (chrome mobile zoom)
+* magnifier glass as example for meta object
+** try out handling of meta-objects
+** example: 'toolbox' that allows moving objects
+** explicitly non-usable, so it does not stick ;)
+** magnifying glass, joystick, ...
 
 Braindump: Morphic Abstractions
 * grabbing <=> manipulating DOM structure (aka setting relative positioning)
