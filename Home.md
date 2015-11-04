@@ -20,3 +20,9 @@ Braindump: Shadow DOM utilization
 ... whatever 'part' stands for
 * each instance of a 'part' sits in shadow DOM, to keep DOM clean.
 * host only stores reference to version and name of 'part'
+
+Persisting/representing morphs
+* morph can be fully described by an html template (including lively4scripts)
+* template can be loaded from somewhere
+* morph-object is reconstructed using the template
+* actual morphs can be created from morph-object and attached to dom
